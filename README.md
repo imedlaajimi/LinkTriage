@@ -21,7 +21,7 @@ LinkTriage is a local-first network diagnostics prototype for Windows, developed
 
 ## Screenshots
 
-*Demonstration screenshots using simulated network data.*
+*Development screenshots with private network addresses redacted*
 
 ### Live monitoring
 ![Live monitoring](screenshots/live-monitoring.png)
