@@ -24,16 +24,16 @@ LinkTriage is a local-first network diagnostics prototype for Windows, developed
 *Development screenshots with private network addresses redacted*
 
 ### Live monitoring
-![Live monitoring](screenshots/live-monitoring.png)
+![Live monitoring](linktriage/live-monitoring.png)
 
 ### Diagnostic assistant
-![Diagnostic assistant](screenshots/diagnostic-assistant.png)
+![Diagnostic assistant](linktriage/diagnostic-assistant.png)
 
 ### Local network discovery
-![Device discovery](screenshots/device-discovery.png)
+![Device discovery](linktriage/device-discovery.png)
 
 ### History and reports
-![History and reports](screenshots/history-reports.png)
+![History and reports](linktriage/history-reports.png)
 
 ## Technologies
 
