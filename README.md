@@ -7,6 +7,11 @@ A local-first network diagnostics prototype for Windows, combining connectivity 
 - Latency anomaly detection using Isolation Forest
 - Connection quality estimates for gaming and streaming
 - Interactive dashboard and incident reports
+- Authorized local IPv4 device discovery (observed devices, not a complete router client list)
+- Wi-Fi signal and adapter status monitoring
+- Short download/upload speed checks
+- Traceroute and extended fault-isolation tests
+- CSV export and downloadable diagnostic reports
 - 62 passing automated tests
 
 ## Getting started
